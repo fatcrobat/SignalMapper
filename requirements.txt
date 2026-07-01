@@ -1,0 +1,7 @@
+PySide6
+Pillow
+lxml
+pyproj
+numpy
+pandas
+reportlab

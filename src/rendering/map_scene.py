@@ -1,0 +1,2 @@
+class MapScene:
+    pass

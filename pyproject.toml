@@ -1,0 +1,5 @@
+[project]
+name="signalmapper"
+version="0.1.0-dev"
+description="Cross-platform RF signal visualization and analysis."
+requires-python=">=3.14"
